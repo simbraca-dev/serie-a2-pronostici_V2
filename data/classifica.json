@@ -1,0 +1,202 @@
+[
+ {
+  "squadra": "Libertas Livorno 1947",
+  "id": "13088",
+  "punti": 28,
+  "g": 16,
+  "v": 14,
+  "p": 2,
+  "fatti": 1289,
+  "subiti": 1119
+ },
+ {
+  "squadra": "Dole Basket Rimini",
+  "id": "100143",
+  "punti": 24,
+  "g": 16,
+  "v": 12,
+  "p": 4,
+  "fatti": 1341,
+  "subiti": 1168
+ },
+ {
+  "squadra": "Halley Campania Avellino Basket",
+  "id": "1501090",
+  "punti": 24,
+  "g": 16,
+  "v": 12,
+  "p": 4,
+  "fatti": 1301,
+  "subiti": 1181
+ },
+ {
+  "squadra": "Flats Service Fortitudo Bologna",
+  "id": "1",
+  "punti": 24,
+  "g": 16,
+  "v": 12,
+  "p": 4,
+  "fatti": 1320,
+  "subiti": 1236
+ },
+ {
+  "squadra": "Lumos Pistoia Basket",
+  "id": "9555",
+  "punti": 22,
+  "g": 16,
+  "v": 11,
+  "p": 5,
+  "fatti": 1227,
+  "subiti": 1128
+ },
+ {
+  "squadra": "RSR Sebastiani Rieti",
+  "id": "1501075",
+  "punti": 22,
+  "g": 16,
+  "v": 11,
+  "p": 5,
+  "fatti": 1213,
+  "subiti": 1196
+ },
+ {
+  "squadra": "Valtur Brindisi",
+  "id": "9675",
+  "punti": 20,
+  "g": 16,
+  "v": 10,
+  "p": 6,
+  "fatti": 1270,
+  "subiti": 1239
+ },
+ {
+  "squadra": "Reale Mutua Torino",
+  "id": "100145",
+  "punti": 20,
+  "g": 16,
+  "v": 10,
+  "p": 6,
+  "fatti": 1163,
+  "subiti": 1165
+ },
+ {
+  "squadra": "UEB Gesteco Cividale",
+  "id": "1501072",
+  "punti": 18,
+  "g": 16,
+  "v": 9,
+  "p": 7,
+  "fatti": 1166,
+  "subiti": 1201
+ },
+ {
+  "squadra": "Unieuro Forlì",
+  "id": "10050",
+  "punti": 16,
+  "g": 16,
+  "v": 8,
+  "p": 8,
+  "fatti": 1338,
+  "subiti": 1301
+ },
+ {
+  "squadra": "Banco di Sardegna Sassari",
+  "id": "9503",
+  "punti": 14,
+  "g": 16,
+  "v": 7,
+  "p": 9,
+  "fatti": 1248,
+  "subiti": 1213
+ },
+ {
+  "squadra": "Elachem Vigevano 1955",
+  "id": "9502",
+  "punti": 14,
+  "g": 16,
+  "v": 7,
+  "p": 9,
+  "fatti": 1267,
+  "subiti": 1305
+ },
+ {
+  "squadra": "Gemini Mestre",
+  "id": "32106",
+  "punti": 12,
+  "g": 16,
+  "v": 7,
+  "p": 9,
+  "fatti": 1200,
+  "subiti": 1220
+ },
+ {
+  "squadra": "CMT Orange Tools Pesaro",
+  "id": "7",
+  "punti": 12,
+  "g": 16,
+  "v": 6,
+  "p": 10,
+  "fatti": 1267,
+  "subiti": 1325
+ },
+ {
+  "squadra": "Wegreenit Urania Milano",
+  "id": "32014",
+  "punti": 10,
+  "g": 16,
+  "v": 5,
+  "p": 11,
+  "fatti": 1193,
+  "subiti": 1262
+ },
+ {
+  "squadra": "ProValue Juvecaserta 2021",
+  "id": "36002",
+  "punti": 8,
+  "g": 16,
+  "v": 4,
+  "p": 12,
+  "fatti": 1262,
+  "subiti": 1312
+ },
+ {
+  "squadra": "Ferraroni Juvi Cremona 1952",
+  "id": "9612",
+  "punti": 8,
+  "g": 16,
+  "v": 4,
+  "p": 12,
+  "fatti": 1232,
+  "subiti": 1315
+ },
+ {
+  "squadra": "Crifo Wines Ruvo di Puglia",
+  "id": "9678",
+  "punti": 8,
+  "g": 16,
+  "v": 4,
+  "p": 12,
+  "fatti": 1221,
+  "subiti": 1320
+ },
+ {
+  "squadra": "La T Tecnica Gema Montecatini",
+  "id": "11033",
+  "punti": 8,
+  "g": 16,
+  "v": 4,
+  "p": 12,
+  "fatti": 1128,
+  "subiti": 1295
+ },
+ {
+  "squadra": "Sella Cento",
+  "id": "100118",
+  "punti": 6,
+  "g": 16,
+  "v": 3,
+  "p": 13,
+  "fatti": 1208,
+  "subiti": 1353
+ }
+]

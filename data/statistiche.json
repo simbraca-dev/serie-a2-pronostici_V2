@@ -1,0 +1,734 @@
+{
+ "attacco": {
+  "1": {
+   "g": 16,
+   "r2": 272,
+   "t2": 529,
+   "r3": 185,
+   "t3": 475,
+   "rl": 221,
+   "tl": 292
+  },
+  "7": {
+   "g": 16,
+   "r2": 290,
+   "t2": 573,
+   "r3": 154,
+   "t3": 442,
+   "rl": 225,
+   "tl": 302
+  },
+  "9502": {
+   "g": 16,
+   "r2": 271,
+   "t2": 558,
+   "r3": 178,
+   "t3": 450,
+   "rl": 191,
+   "tl": 264
+  },
+  "9503": {
+   "g": 16,
+   "r2": 273,
+   "t2": 558,
+   "r3": 156,
+   "t3": 433,
+   "rl": 234,
+   "tl": 306
+  },
+  "9555": {
+   "g": 16,
+   "r2": 317,
+   "t2": 609,
+   "r3": 112,
+   "t3": 362,
+   "rl": 257,
+   "tl": 358
+  },
+  "9612": {
+   "g": 16,
+   "r2": 270,
+   "t2": 519,
+   "r3": 147,
+   "t3": 451,
+   "rl": 251,
+   "tl": 359
+  },
+  "9675": {
+   "g": 16,
+   "r2": 329,
+   "t2": 582,
+   "r3": 137,
+   "t3": 377,
+   "rl": 201,
+   "tl": 267
+  },
+  "9678": {
+   "g": 16,
+   "r2": 274,
+   "t2": 582,
+   "r3": 144,
+   "t3": 378,
+   "rl": 241,
+   "tl": 311
+  },
+  "10050": {
+   "g": 16,
+   "r2": 317,
+   "t2": 604,
+   "r3": 147,
+   "t3": 423,
+   "rl": 263,
+   "tl": 387
+  },
+  "11033": {
+   "g": 16,
+   "r2": 256,
+   "t2": 532,
+   "r3": 137,
+   "t3": 455,
+   "rl": 205,
+   "tl": 284
+  },
+  "13088": {
+   "g": 16,
+   "r2": 304,
+   "t2": 612,
+   "r3": 148,
+   "t3": 400,
+   "rl": 237,
+   "tl": 334
+  },
+  "32014": {
+   "g": 16,
+   "r2": 324,
+   "t2": 634,
+   "r3": 103,
+   "t3": 309,
+   "rl": 236,
+   "tl": 368
+  },
+  "32106": {
+   "g": 16,
+   "r2": 259,
+   "t2": 525,
+   "r3": 159,
+   "t3": 486,
+   "rl": 205,
+   "tl": 285
+  },
+  "36002": {
+   "g": 16,
+   "r2": 268,
+   "t2": 490,
+   "r3": 159,
+   "t3": 472,
+   "rl": 249,
+   "tl": 334
+  },
+  "100118": {
+   "g": 16,
+   "r2": 266,
+   "t2": 536,
+   "r3": 149,
+   "t3": 482,
+   "rl": 229,
+   "tl": 311
+  },
+  "100143": {
+   "g": 16,
+   "r2": 342,
+   "t2": 649,
+   "r3": 153,
+   "t3": 399,
+   "rl": 198,
+   "tl": 270
+  },
+  "100145": {
+   "g": 16,
+   "r2": 288,
+   "t2": 578,
+   "r3": 128,
+   "t3": 405,
+   "rl": 203,
+   "tl": 285
+  },
+  "1501072": {
+   "g": 16,
+   "r2": 309,
+   "t2": 616,
+   "r3": 122,
+   "t3": 412,
+   "rl": 182,
+   "tl": 261
+  },
+  "1501075": {
+   "g": 16,
+   "r2": 238,
+   "t2": 495,
+   "r3": 157,
+   "t3": 464,
+   "rl": 266,
+   "tl": 361
+  },
+  "1501090": {
+   "g": 16,
+   "r2": 298,
+   "t2": 538,
+   "r3": 169,
+   "t3": 484,
+   "rl": 198,
+   "tl": 280
+  }
+ },
+ "difesa": {
+  "100118": {
+   "g": 16,
+   "r2": 327,
+   "t2": 598,
+   "r3": 154,
+   "t3": 406,
+   "rl": 237,
+   "tl": 316
+  },
+  "1501075": {
+   "g": 16,
+   "r2": 291,
+   "t2": 586,
+   "r3": 138,
+   "t3": 407,
+   "rl": 200,
+   "tl": 281
+  },
+  "11033": {
+   "g": 16,
+   "r2": 320,
+   "t2": 652,
+   "r3": 157,
+   "t3": 401,
+   "rl": 184,
+   "tl": 267
+  },
+  "1501072": {
+   "g": 16,
+   "r2": 275,
+   "t2": 569,
+   "r3": 143,
+   "t3": 418,
+   "rl": 222,
+   "tl": 304
+  },
+  "10050": {
+   "g": 16,
+   "r2": 320,
+   "t2": 613,
+   "r3": 147,
+   "t3": 434,
+   "rl": 220,
+   "tl": 306
+  },
+  "100143": {
+   "g": 16,
+   "r2": 264,
+   "t2": 540,
+   "r3": 131,
+   "t3": 413,
+   "rl": 247,
+   "tl": 343
+  },
+  "1501090": {
+   "g": 16,
+   "r2": 264,
+   "t2": 568,
+   "r3": 158,
+   "t3": 447,
+   "rl": 179,
+   "tl": 274
+  },
+  "9503": {
+   "g": 16,
+   "r2": 264,
+   "t2": 529,
+   "r3": 143,
+   "t3": 443,
+   "rl": 256,
+   "tl": 333
+  },
+  "32106": {
+   "g": 16,
+   "r2": 298,
+   "t2": 596,
+   "r3": 136,
+   "t3": 418,
+   "rl": 216,
+   "tl": 288
+  },
+  "9678": {
+   "g": 16,
+   "r2": 304,
+   "t2": 549,
+   "r3": 171,
+   "t3": 492,
+   "rl": 199,
+   "tl": 272
+  },
+  "100145": {
+   "g": 16,
+   "r2": 276,
+   "t2": 553,
+   "r3": 116,
+   "t3": 355,
+   "rl": 265,
+   "tl": 368
+  },
+  "32014": {
+   "g": 16,
+   "r2": 277,
+   "t2": 530,
+   "r3": 159,
+   "t3": 432,
+   "rl": 231,
+   "tl": 320
+  },
+  "9675": {
+   "g": 16,
+   "r2": 302,
+   "t2": 596,
+   "r3": 137,
+   "t3": 428,
+   "rl": 224,
+   "tl": 319
+  },
+  "9555": {
+   "g": 16,
+   "r2": 263,
+   "t2": 537,
+   "r3": 130,
+   "t3": 430,
+   "rl": 212,
+   "tl": 295
+  },
+  "13088": {
+   "g": 16,
+   "r2": 266,
+   "t2": 558,
+   "r3": 118,
+   "t3": 383,
+   "rl": 233,
+   "tl": 326
+  },
+  "7": {
+   "g": 16,
+   "r2": 323,
+   "t2": 590,
+   "r3": 155,
+   "t3": 440,
+   "rl": 214,
+   "tl": 279
+  },
+  "9502": {
+   "g": 16,
+   "r2": 289,
+   "t2": 566,
+   "r3": 162,
+   "t3": 421,
+   "rl": 241,
+   "tl": 316
+  },
+  "36002": {
+   "g": 16,
+   "r2": 260,
+   "t2": 496,
+   "r3": 183,
+   "t3": 509,
+   "rl": 243,
+   "tl": 327
+  },
+  "9612": {
+   "g": 16,
+   "r2": 310,
+   "t2": 560,
+   "r3": 154,
+   "t3": 451,
+   "rl": 233,
+   "tl": 334
+  },
+  "1": {
+   "g": 16,
+   "r2": 272,
+   "t2": 533,
+   "r3": 152,
+   "t3": 431,
+   "rl": 236,
+   "tl": 351
+  }
+ },
+ "giocatori": [
+  {
+   "nome": "Jazz Johnson",
+   "squadra": "9678",
+   "valutazione": 22.9,
+   "presenze": 11
+  },
+  {
+   "nome": "Stacy Davis iv",
+   "squadra": "100118",
+   "valutazione": 22.4,
+   "presenze": 11
+  },
+  {
+   "nome": "Regimantas Miniotas",
+   "squadra": "7",
+   "valutazione": 21.4,
+   "presenze": 16
+  },
+  {
+   "nome": "Paulius Sorokas",
+   "squadra": "1",
+   "valutazione": 21.1,
+   "presenze": 16
+  },
+  {
+   "nome": "Caleb Walker",
+   "squadra": "9555",
+   "valutazione": 20.9,
+   "presenze": 16
+  },
+  {
+   "nome": "Jacorey Williams",
+   "squadra": "9675",
+   "valutazione": 20.6,
+   "presenze": 16
+  },
+  {
+   "nome": "Deshawn Freeman",
+   "squadra": "9502",
+   "valutazione": 19.2,
+   "presenze": 10
+  },
+  {
+   "nome": "Matthew james Tiby",
+   "squadra": "13088",
+   "valutazione": 18.7,
+   "presenze": 15
+  },
+  {
+   "nome": "Justin Robinson",
+   "squadra": "9612",
+   "valutazione": 18.2,
+   "presenze": 13
+  },
+  {
+   "nome": "Alessandro Gentile",
+   "squadra": "32014",
+   "valutazione": 17.8,
+   "presenze": 14
+  },
+  {
+   "nome": "Hasan Varence",
+   "squadra": "32106",
+   "valutazione": 17.1,
+   "presenze": 16
+  },
+  {
+   "nome": "Marcus Santos-silva",
+   "squadra": "10050",
+   "valutazione": 17.0,
+   "presenze": 11
+  },
+  {
+   "nome": "Tevin Mack",
+   "squadra": "7",
+   "valutazione": 17.0,
+   "presenze": 15
+  },
+  {
+   "nome": "Matteo Imbro'",
+   "squadra": "1501075",
+   "valutazione": 16.9,
+   "presenze": 16
+  },
+  {
+   "nome": "Anthony Morse",
+   "squadra": "32014",
+   "valutazione": 16.5,
+   "presenze": 14
+  },
+  {
+   "nome": "Federico Massone",
+   "squadra": "100145",
+   "valutazione": 16.4,
+   "presenze": 16
+  },
+  {
+   "nome": "Keshawn Curry",
+   "squadra": "32106",
+   "valutazione": 16.4,
+   "presenze": 16
+  },
+  {
+   "nome": "Nicola Berdini",
+   "squadra": "10050",
+   "valutazione": 16.4,
+   "presenze": 14
+  },
+  {
+   "nome": "Jeff Brooks",
+   "squadra": "9503",
+   "valutazione": 16.1,
+   "presenze": 15
+  },
+  {
+   "nome": "Davide Denegri",
+   "squadra": "100143",
+   "valutazione": 16.1,
+   "presenze": 12
+  },
+  {
+   "nome": "Andrea Cinciarini",
+   "squadra": "9675",
+   "valutazione": 16.0,
+   "presenze": 13
+  },
+  {
+   "nome": "Lucio Redivo",
+   "squadra": "1501072",
+   "valutazione": 16.0,
+   "presenze": 16
+  },
+  {
+   "nome": "Joonas Riismaa",
+   "squadra": "9503",
+   "valutazione": 15.9,
+   "presenze": 14
+  },
+  {
+   "nome": "Domenico D'argenzio",
+   "squadra": "36002",
+   "valutazione": 15.7,
+   "presenze": 15
+  },
+  {
+   "nome": "Ife Ajayi",
+   "squadra": "9555",
+   "valutazione": 15.3,
+   "presenze": 16
+  },
+  {
+   "nome": "Samuele Moretti",
+   "squadra": "100118",
+   "valutazione": 15.2,
+   "presenze": 16
+  },
+  {
+   "nome": "Blake Francis",
+   "squadra": "1501090",
+   "valutazione": 15.2,
+   "presenze": 16
+  },
+  {
+   "nome": "Avery Woodson",
+   "squadra": "100118",
+   "valutazione": 15.1,
+   "presenze": 11
+  },
+  {
+   "nome": "Jayvon Graves",
+   "squadra": "13088",
+   "valutazione": 14.8,
+   "presenze": 16
+  },
+  {
+   "nome": "Bryce Nze",
+   "squadra": "9503",
+   "valutazione": 14.7,
+   "presenze": 10
+  },
+  {
+   "nome": "Tariq Owens",
+   "squadra": "1501090",
+   "valutazione": 14.7,
+   "presenze": 16
+  },
+  {
+   "nome": "Mattia Palumbo",
+   "squadra": "1501090",
+   "valutazione": 14.4,
+   "presenze": 16
+  },
+  {
+   "nome": "Terry Allen",
+   "squadra": "100145",
+   "valutazione": 14.3,
+   "presenze": 16
+  },
+  {
+   "nome": "Riccardo Chinellato",
+   "squadra": "9678",
+   "valutazione": 14.1,
+   "presenze": 15
+  },
+  {
+   "nome": "Jaron tremel Johnson",
+   "squadra": "36002",
+   "valutazione": 14.0,
+   "presenze": 16
+  },
+  {
+   "nome": "Kendrick Ray",
+   "squadra": "9675",
+   "valutazione": 13.9,
+   "presenze": 16
+  },
+  {
+   "nome": "Devonte Green",
+   "squadra": "1501075",
+   "valutazione": 13.6,
+   "presenze": 14
+  },
+  {
+   "nome": "Pierpaolo Marini",
+   "squadra": "100143",
+   "valutazione": 13.5,
+   "presenze": 16
+  },
+  {
+   "nome": "Giacomo Dell'agnello",
+   "squadra": "1501090",
+   "valutazione": 13.4,
+   "presenze": 16
+  },
+  {
+   "nome": "Matteo Schina",
+   "squadra": "9555",
+   "valutazione": 13.4,
+   "presenze": 16
+  },
+  {
+   "nome": "Alfredo Boglio",
+   "squadra": "9502",
+   "valutazione": 13.4,
+   "presenze": 16
+  },
+  {
+   "nome": "Isaiah Brickner",
+   "squadra": "9502",
+   "valutazione": 13.1,
+   "presenze": 16
+  },
+  {
+   "nome": "Deshawn Stephens",
+   "squadra": "100143",
+   "valutazione": 13.1,
+   "presenze": 16
+  },
+  {
+   "nome": "Marquis Barnett",
+   "squadra": "11033",
+   "valutazione": 13.1,
+   "presenze": 16
+  },
+  {
+   "nome": "Mattia Udom",
+   "squadra": "100143",
+   "valutazione": 12.9,
+   "presenze": 16
+  },
+  {
+   "nome": "Francesco Pellegrino",
+   "squadra": "11033",
+   "valutazione": 12.8,
+   "presenze": 16
+  },
+  {
+   "nome": "Luca Tozzi",
+   "squadra": "13088",
+   "valutazione": 12.4,
+   "presenze": 16
+  },
+  {
+   "nome": "Zach Harvey",
+   "squadra": "100145",
+   "valutazione": 12.4,
+   "presenze": 16
+  },
+  {
+   "nome": "Jalen Henry",
+   "squadra": "36002",
+   "valutazione": 12.3,
+   "presenze": 16
+  },
+  {
+   "nome": "Matteo Fantinelli",
+   "squadra": "1",
+   "valutazione": 12.2,
+   "presenze": 15
+  },
+  {
+   "nome": "Alexander Cicchetti",
+   "squadra": "9612",
+   "valutazione": 12.2,
+   "presenze": 16
+  },
+  {
+   "nome": "Dustin Hogue",
+   "squadra": "9678",
+   "valutazione": 12.2,
+   "presenze": 16
+  },
+  {
+   "nome": "Ion Lupusor",
+   "squadra": "11033",
+   "valutazione": 11.3,
+   "presenze": 16
+  },
+  {
+   "nome": "Lorenzo Piccin",
+   "squadra": "1501075",
+   "valutazione": 10.8,
+   "presenze": 16
+  },
+  {
+   "nome": "Alessandro Ferrari",
+   "squadra": "1501072",
+   "valutazione": 10.7,
+   "presenze": 15
+  },
+  {
+   "nome": "Matteo Berti",
+   "squadra": "1501072",
+   "valutazione": 10.7,
+   "presenze": 13
+  },
+  {
+   "nome": "Nazzareno Italiano",
+   "squadra": "32014",
+   "valutazione": 10.8,
+   "presenze": 16
+  },
+  {
+   "nome": "Raphael Gaspardo",
+   "squadra": "10050",
+   "valutazione": 11.3,
+   "presenze": 15
+  },
+  {
+   "nome": "Alessandro Zanelli",
+   "squadra": "1",
+   "valutazione": 10.3,
+   "presenze": 16
+  },
+  {
+   "nome": "Eric Reed jr.",
+   "squadra": "9612",
+   "valutazione": 10.4,
+   "presenze": 10
+  },
+  {
+   "nome": "Lorenzo Galmarini",
+   "squadra": "32106",
+   "valutazione": 9.4,
+   "presenze": 14
+  }
+ ]
+}

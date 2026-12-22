@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123f45">
+<title>Pronostico Serie A2</title>
+<style>
+:root{--campo:#123f45;--riga:#5f9296;--palla:#f07d2a;--testo:#fff;--scuro:#0b2a2e;--tenue:#b9d3d4}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;background:var(--campo);color:var(--testo);
+ font-family:"Avenir Next Condensed","Roboto Condensed","Arial Narrow",Arial,sans-serif;
+ display:flex;flex-direction:column;align-items:center}
+.centro{position:relative;width:100%;flex:1;min-height:300px;display:grid;place-items:center;overflow:hidden}
+.centro::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:3px solid var(--riga)}
+.centro::after{content:"";position:absolute;width:min(78vw,330px);aspect-ratio:1;border:3px solid var(--riga);border-radius:50%}
+button{position:relative;z-index:1;width:min(56vw,236px);aspect-ratio:1;border:0;border-radius:50%;cursor:pointer;
+ background:var(--palla);color:var(--scuro);font-family:inherit;font-weight:700;font-size:clamp(1.6rem,7.6vw,2.05rem);line-height:1;transition:transform .15s}
+button:hover{transform:scale(1.03)}button:active{transform:scale(.96)}
+button:focus-visible{outline:4px solid #fff;outline-offset:5px}
+.aperto .centro{flex:none;min-height:0;height:190px}
+.aperto .centro::after{width:176px}
+.aperto button{width:132px;font-size:1.2rem}
+main{width:100%;max-width:640px;padding:0 16px 40px}
+main:empty{display:none}
+h1{font-size:1.7rem;margin:18px 0 6px;text-align:center}
+ul{list-style:none;margin:0;padding:0}
+li{padding:16px 0;border-bottom:1px solid var(--riga)}
+li:last-child{border:0}
+.quando{color:var(--tenue);font-size:.95rem;margin-bottom:6px}
+.sq{display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:1.2rem;line-height:1.4;color:var(--tenue)}
+.sq b{font-size:1.75rem;line-height:1.2;font-variant-numeric:tabular-nums}
+.sq.vince{color:#fff;font-weight:700}.sq.vince b{color:var(--palla)}
+.sq b{font-weight:700}
+.msg{text-align:center;font-size:1.15rem;line-height:1.45;margin-top:22px}
+@media (prefers-reduced-motion:reduce){button{transition:none}}
+</style>
+</head>
+<body>
+<div class="centro"><button id="vai" type="button">Pronostico</button></div>
+<main id="esito" aria-live="polite"></main>
+<script>
+const esito = document.getElementById('esito');
+const el = (tag, cls, testo) => {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (testo != null) e.textContent = testo;
+  return e;
+};
+// Ricarica i dati a ogni pressione, cosi' la pagina aperta da ieri mostra il turno nuovo.
+const carica = () => new Promise((ok, ko) => {
+  const s = el('script');
+  s.src = 'pronostici.js' + (location.protocol === 'file:' ? '' : '?t=' + Date.now());
+  s.onload = () => { s.remove(); ok(window.PRONOSTICI); };
+  s.onerror = () => { s.remove(); ko(); };
+  document.head.append(s);
+});
+const giorno = d => new Date(d + 'T12:00').toLocaleDateString('it-IT', {weekday:'long', day:'numeric', month:'long'});
+function squadra(nome, punti, vince) {
+  const r = el('div', 'sq' + (vince ? ' vince' : ''));
+  r.append(el('span', '', nome), el('b', '', punti));
+  return r;
+}
+function mostra(d) {
+  esito.replaceChildren();
+  if (!d.partite.length) {
+    esito.append(el('p', 'msg', 'Nessuna partita in calendario al momento.'));
+    return;
+  }
+  esito.append(el('h1', '', d.giornata + 'ª giornata'));
+  const ul = el('ul');
+  for (const p of d.partite) {
+    const li = el('li');
+    const rec = p.giornata !== d.giornata ? ', recupero ' + p.giornata + 'ª giornata' : '';
+    li.append(el('div', 'quando', giorno(p.data) + (p.ora ? ', ' + p.ora : '') + rec),
+      squadra(p.casa, p.pc, p.pc > p.po), squadra(p.ospite, p.po, p.po > p.pc));
+    ul.append(li);
+  }
+  esito.append(ul);
+}
+document.getElementById('vai').addEventListener('click', async () => {
+  try { mostra(await carica()); }
+  catch { esito.replaceChildren(el('p', 'msg', 'Pronostici non caricati. Controlla la connessione e premi di nuovo.')); }
+  document.body.classList.add('aperto');
+});
+</script>
+</body>
+</html>
