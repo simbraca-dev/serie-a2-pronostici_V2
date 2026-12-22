@@ -1,6 +1,6 @@
 window.PRONOSTICI = {
  "giornata": 17,
- "aggiornato": "2026-12-22T15:57",
+ "aggiornato": "2026-12-22T17:11",
  "partite": [
   {
    "giornata": 17,
@@ -44,7 +44,7 @@ window.PRONOSTICI = {
    "ora": "20:30",
    "casa": "Ferraroni Juvi Cremona 1952",
    "ospite": "Unieuro Forlì",
-   "pc": 81,
+   "pc": 82,
    "po": 83
   },
   {
@@ -71,7 +71,7 @@ window.PRONOSTICI = {
    "ora": "20:45",
    "casa": "Libertas Livorno 1947",
    "ospite": "CMT Orange Tools Pesaro",
-   "pc": 84,
+   "pc": 83,
    "po": 73
   },
   {
