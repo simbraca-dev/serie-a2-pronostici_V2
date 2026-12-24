@@ -1,6 +1,6 @@
 window.PRONOSTICI = {
  "giornata": 18,
- "aggiornato": "2026-12-24T07:04",
+ "aggiornato": "2026-12-24T15:16",
  "partite": [
   {
    "giornata": 18,
@@ -26,7 +26,7 @@ window.PRONOSTICI = {
    "ora": "20:30",
    "casa": "Unieuro Forlì",
    "ospite": "Reale Mutua Torino",
-   "pc": 78,
+   "pc": 79,
    "po": 77
   },
   {
@@ -44,7 +44,7 @@ window.PRONOSTICI = {
    "ora": "20:30",
    "casa": "La T Tecnica Gema Montecatini",
    "ospite": "Elachem Vigevano 1955",
-   "pc": 78,
+   "pc": 77,
    "po": 79
   },
   {
