@@ -1,96 +1,96 @@
 window.PRONOSTICI = {
- "giornata": 17,
- "aggiornato": "2026-12-23T15:19",
+ "giornata": 18,
+ "aggiornato": "2026-12-24T07:04",
  "partite": [
   {
-   "giornata": 17,
-   "data": "2026-12-23",
+   "giornata": 18,
+   "data": "2026-12-30",
    "ora": "20:30",
-   "casa": "Flats Service Fortitudo Bologna",
-   "ospite": "UEB Gesteco Cividale",
-   "pc": 81,
-   "po": 74
-  },
-  {
-   "giornata": 17,
-   "data": "2026-12-23",
-   "ora": "20:30",
-   "casa": "Valtur Brindisi",
-   "ospite": "Crifo Wines Ruvo di Puglia",
-   "pc": 83,
-   "po": 76
-  },
-  {
-   "giornata": 17,
-   "data": "2026-12-23",
-   "ora": "20:30",
-   "casa": "ProValue Juvecaserta 2021",
-   "ospite": "Dole Basket Rimini",
-   "pc": 78,
-   "po": 82
-  },
-  {
-   "giornata": 17,
-   "data": "2026-12-23",
-   "ora": "20:30",
-   "casa": "Sella Cento",
-   "ospite": "Reale Mutua Torino",
-   "pc": 76,
-   "po": 77
-  },
-  {
-   "giornata": 17,
-   "data": "2026-12-23",
-   "ora": "20:30",
-   "casa": "Ferraroni Juvi Cremona 1952",
-   "ospite": "Unieuro Forlì",
-   "pc": 82,
-   "po": 83
-  },
-  {
-   "giornata": 17,
-   "data": "2026-12-23",
-   "ora": "20:30",
-   "casa": "La T Tecnica Gema Montecatini",
-   "ospite": "Wegreenit Urania Milano",
-   "pc": 75,
-   "po": 76
-  },
-  {
-   "giornata": 17,
-   "data": "2026-12-23",
-   "ora": "20:30",
-   "casa": "Lumos Pistoia Basket",
-   "ospite": "Banco di Sardegna Sassari",
-   "pc": 78,
+   "casa": "Halley Campania Avellino Basket",
+   "ospite": "Sella Cento",
+   "pc": 84,
    "po": 72
   },
   {
-   "giornata": 17,
-   "data": "2026-12-23",
-   "ora": "20:45",
-   "casa": "Libertas Livorno 1947",
-   "ospite": "CMT Orange Tools Pesaro",
-   "pc": 83,
-   "po": 73
+   "giornata": 18,
+   "data": "2026-12-30",
+   "ora": "20:30",
+   "casa": "UEB Gesteco Cividale",
+   "ospite": "Ferraroni Juvi Cremona 1952",
+   "pc": 78,
+   "po": 75
   },
   {
-   "giornata": 17,
-   "data": "2026-12-23",
-   "ora": "21:00",
-   "casa": "RSR Sebastiani Rieti",
-   "ospite": "Halley Campania Avellino Basket",
-   "pc": 76,
+   "giornata": 18,
+   "data": "2026-12-30",
+   "ora": "20:30",
+   "casa": "Unieuro Forlì",
+   "ospite": "Reale Mutua Torino",
+   "pc": 78,
    "po": 77
   },
   {
-   "giornata": 17,
-   "data": "2026-12-23",
-   "ora": "21:00",
-   "casa": "Elachem Vigevano 1955",
-   "ospite": "Gemini Mestre",
-   "pc": 79,
+   "giornata": 18,
+   "data": "2026-12-30",
+   "ora": "20:30",
+   "casa": "Gemini Mestre",
+   "ospite": "Wegreenit Urania Milano",
+   "pc": 78,
+   "po": 74
+  },
+  {
+   "giornata": 18,
+   "data": "2026-12-30",
+   "ora": "20:30",
+   "casa": "La T Tecnica Gema Montecatini",
+   "ospite": "Elachem Vigevano 1955",
+   "pc": 78,
+   "po": 79
+  },
+  {
+   "giornata": 18,
+   "data": "2026-12-30",
+   "ora": "20:30",
+   "casa": "CMT Orange Tools Pesaro",
+   "ospite": "Lumos Pistoia Basket",
+   "pc": 75,
+   "po": 80
+  },
+  {
+   "giornata": 18,
+   "data": "2026-12-30",
+   "ora": "20:30",
+   "casa": "Dole Basket Rimini",
+   "ospite": "Valtur Brindisi",
+   "pc": 83,
    "po": 76
+  },
+  {
+   "giornata": 18,
+   "data": "2026-12-30",
+   "ora": "20:30",
+   "casa": "Banco di Sardegna Sassari",
+   "ospite": "Flats Service Fortitudo Bologna",
+   "pc": 80,
+   "po": 79
+  },
+  {
+   "giornata": 18,
+   "data": "2026-12-30",
+   "ora": "20:45",
+   "casa": "Libertas Livorno 1947",
+   "ospite": "RSR Sebastiani Rieti",
+   "pc": 79,
+   "po": 70
+  },
+  {
+   "giornata": 18,
+   "data": "2026-12-30",
+   "ora": "21:00",
+   "casa": "Crifo Wines Ruvo di Puglia",
+   "ospite": "ProValue Juvecaserta 2021",
+   "pc": 81,
+   "po": 80
   }
  ]
 };

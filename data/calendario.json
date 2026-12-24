@@ -1928,8 +1928,8 @@
   "nome_casa": "Flats Service Fortitudo Bologna",
   "ospite": "1501072",
   "nome_ospite": "UEB Gesteco Cividale",
-  "pc": null,
-  "po": null
+  "pc": 68,
+  "po": 60
  },
  {
   "id": "ita2_561",
@@ -1940,8 +1940,8 @@
   "nome_casa": "Valtur Brindisi",
   "ospite": "9678",
   "nome_ospite": "Crifo Wines Ruvo di Puglia",
-  "pc": null,
-  "po": null
+  "pc": 77,
+  "po": 74
  },
  {
   "id": "ita2_562",
@@ -1952,8 +1952,8 @@
   "nome_casa": "ProValue Juvecaserta 2021",
   "ospite": "100143",
   "nome_ospite": "Dole Basket Rimini",
-  "pc": null,
-  "po": null
+  "pc": 84,
+  "po": 93
  },
  {
   "id": "ita2_563",
@@ -1964,8 +1964,8 @@
   "nome_casa": "Sella Cento",
   "ospite": "100145",
   "nome_ospite": "Reale Mutua Torino",
-  "pc": null,
-  "po": null
+  "pc": 59,
+  "po": 78
  },
  {
   "id": "ita2_564",
@@ -1976,8 +1976,8 @@
   "nome_casa": "Ferraroni Juvi Cremona 1952",
   "ospite": "10050",
   "nome_ospite": "Unieuro Forlì",
-  "pc": null,
-  "po": null
+  "pc": 79,
+  "po": 72
  },
  {
   "id": "ita2_566",
@@ -1988,8 +1988,8 @@
   "nome_casa": "La T Tecnica Gema Montecatini",
   "ospite": "32014",
   "nome_ospite": "Wegreenit Urania Milano",
-  "pc": null,
-  "po": null
+  "pc": 75,
+  "po": 87
  },
  {
   "id": "ita2_567",
@@ -2000,8 +2000,8 @@
   "nome_casa": "Lumos Pistoia Basket",
   "ospite": "9503",
   "nome_ospite": "Banco di Sardegna Sassari",
-  "pc": null,
-  "po": null
+  "pc": 96,
+  "po": 81
  },
  {
   "id": "ita2_565",
@@ -2012,8 +2012,8 @@
   "nome_casa": "Libertas Livorno 1947",
   "ospite": "7",
   "nome_ospite": "CMT Orange Tools Pesaro",
-  "pc": null,
-  "po": null
+  "pc": 74,
+  "po": 56
  },
  {
   "id": "ita2_568",
@@ -2024,8 +2024,8 @@
   "nome_casa": "RSR Sebastiani Rieti",
   "ospite": "1501090",
   "nome_ospite": "Halley Campania Avellino Basket",
-  "pc": null,
-  "po": null
+  "pc": 59,
+  "po": 70
  },
  {
   "id": "ita2_569",
@@ -2036,8 +2036,8 @@
   "nome_casa": "Elachem Vigevano 1955",
   "ospite": "32106",
   "nome_ospite": "Gemini Mestre",
-  "pc": null,
-  "po": null
+  "pc": 71,
+  "po": 91
  },
  {
   "id": "ita2_570",
