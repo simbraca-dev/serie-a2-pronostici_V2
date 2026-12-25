@@ -587,12 +587,6 @@
    "presenze": 17
   },
   {
-   "nome": "Pierpaolo Marini",
-   "squadra": "100143",
-   "valutazione": 13.5,
-   "presenze": 17
-  },
-  {
    "nome": "Alexander Cicchetti",
    "squadra": "9612",
    "valutazione": 13.5,
@@ -603,6 +597,12 @@
    "squadra": "1501075",
    "valutazione": 13.4,
    "presenze": 15
+  },
+  {
+   "nome": "Pierpaolo Marini",
+   "squadra": "100143",
+   "valutazione": 13.4,
+   "presenze": 17
   },
   {
    "nome": "Matteo Schina",
@@ -623,14 +623,14 @@
    "presenze": 17
   },
   {
-   "nome": "Alfredo Boglio",
-   "squadra": "9502",
+   "nome": "Mattia Udom",
+   "squadra": "100143",
    "valutazione": 12.9,
    "presenze": 17
   },
   {
-   "nome": "Mattia Udom",
-   "squadra": "100143",
+   "nome": "Alfredo Boglio",
+   "squadra": "9502",
    "valutazione": 12.9,
    "presenze": 17
   },
@@ -665,14 +665,14 @@
    "presenze": 12
   },
   {
-   "nome": "Francesco Pellegrino",
-   "squadra": "11033",
+   "nome": "Jalen Henry",
+   "squadra": "36002",
    "valutazione": 12.0,
    "presenze": 17
   },
   {
-   "nome": "Jalen Henry",
-   "squadra": "36002",
+   "nome": "Francesco Pellegrino",
+   "squadra": "11033",
    "valutazione": 12.0,
    "presenze": 17
   },
@@ -803,16 +803,16 @@
    "presenze": 12
   },
   {
-   "nome": "Vittorio Nobile",
-   "squadra": "36002",
-   "valutazione": 10.0,
-   "presenze": 15
-  },
-  {
    "nome": "Alessandro Simioni",
    "squadra": "100143",
    "valutazione": 10.0,
    "presenze": 17
+  },
+  {
+   "nome": "Vittorio Nobile",
+   "squadra": "36002",
+   "valutazione": 10.0,
+   "presenze": 15
   },
   {
    "nome": "Giovanni Tomassini",
