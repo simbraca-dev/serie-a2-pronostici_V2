@@ -182,14 +182,50 @@
   }
  },
  "difesa": {
-  "9678": {
+  "36002": {
+   "g": 17,
+   "r2": 279,
+   "t2": 521,
+   "r3": 197,
+   "t3": 541,
+   "rl": 256,
+   "tl": 345
+  },
+  "13088": {
+   "g": 17,
+   "r2": 281,
+   "t2": 589,
+   "r3": 122,
+   "t3": 406,
+   "rl": 247,
+   "tl": 349
+  },
+  "32106": {
+   "g": 17,
+   "r2": 312,
+   "t2": 631,
+   "r3": 146,
+   "t3": 445,
+   "rl": 229,
+   "tl": 306
+  },
+  "100145": {
+   "g": 17,
+   "r2": 288,
+   "t2": 589,
+   "r3": 120,
+   "t3": 372,
+   "rl": 288,
+   "tl": 397
+  },
+  "9675": {
    "g": 17,
    "r2": 324,
-   "t2": 585,
-   "r3": 180,
-   "t3": 516,
-   "rl": 209,
-   "tl": 284
+   "t2": 638,
+   "r3": 143,
+   "t3": 449,
+   "rl": 236,
+   "tl": 336
   },
   "32014": {
    "g": 17,
@@ -199,15 +235,6 @@
    "t3": 461,
    "rl": 248,
    "tl": 341
-  },
-  "1": {
-   "g": 17,
-   "r2": 290,
-   "t2": 572,
-   "r3": 158,
-   "t3": 458,
-   "rl": 242,
-   "tl": 360
   },
   "1501072": {
    "g": 17,
@@ -227,15 +254,6 @@
    "rl": 255,
    "tl": 337
   },
-  "9675": {
-   "g": 17,
-   "r2": 324,
-   "t2": 638,
-   "r3": 143,
-   "t3": 449,
-   "rl": 236,
-   "tl": 336
-  },
   "100143": {
    "g": 17,
    "r2": 276,
@@ -254,51 +272,6 @@
    "rl": 241,
    "tl": 344
   },
-  "9503": {
-   "g": 17,
-   "r2": 291,
-   "t2": 570,
-   "r3": 152,
-   "t3": 465,
-   "rl": 271,
-   "tl": 353
-  },
-  "13088": {
-   "g": 17,
-   "r2": 281,
-   "t2": 589,
-   "r3": 122,
-   "t3": 406,
-   "rl": 247,
-   "tl": 349
-  },
-  "100145": {
-   "g": 17,
-   "r2": 288,
-   "t2": 589,
-   "r3": 120,
-   "t3": 372,
-   "rl": 288,
-   "tl": 397
-  },
-  "1501075": {
-   "g": 17,
-   "r2": 311,
-   "t2": 623,
-   "r3": 146,
-   "t3": 436,
-   "rl": 206,
-   "tl": 291
-  },
-  "10050": {
-   "g": 17,
-   "r2": 340,
-   "t2": 648,
-   "r3": 154,
-   "t3": 460,
-   "rl": 238,
-   "tl": 329
-  },
   "7": {
    "g": 17,
    "r2": 345,
@@ -308,14 +281,41 @@
    "rl": 229,
    "tl": 297
   },
-  "1501090": {
+  "9503": {
    "g": 17,
-   "r2": 280,
-   "t2": 598,
-   "r3": 162,
-   "t3": 474,
-   "rl": 194,
-   "tl": 292
+   "r2": 291,
+   "t2": 570,
+   "r3": 152,
+   "t3": 465,
+   "rl": 271,
+   "tl": 353
+  },
+  "9502": {
+   "g": 17,
+   "r2": 305,
+   "t2": 597,
+   "r3": 176,
+   "t3": 450,
+   "rl": 258,
+   "tl": 335
+  },
+  "1": {
+   "g": 17,
+   "r2": 290,
+   "t2": 572,
+   "r3": 158,
+   "t3": 458,
+   "rl": 242,
+   "tl": 360
+  },
+  "10050": {
+   "g": 17,
+   "r2": 340,
+   "t2": 648,
+   "r3": 154,
+   "t3": 460,
+   "rl": 238,
+   "tl": 329
   },
   "11033": {
    "g": 17,
@@ -335,32 +335,32 @@
    "rl": 225,
    "tl": 310
   },
-  "32106": {
+  "9678": {
    "g": 17,
-   "r2": 312,
-   "t2": 631,
+   "r2": 324,
+   "t2": 585,
+   "r3": 180,
+   "t3": 516,
+   "rl": 209,
+   "tl": 284
+  },
+  "1501090": {
+   "g": 17,
+   "r2": 280,
+   "t2": 598,
+   "r3": 162,
+   "t3": 474,
+   "rl": 194,
+   "tl": 292
+  },
+  "1501075": {
+   "g": 17,
+   "r2": 311,
+   "t2": 623,
    "r3": 146,
-   "t3": 445,
-   "rl": 229,
-   "tl": 306
-  },
-  "36002": {
-   "g": 17,
-   "r2": 279,
-   "t2": 521,
-   "r3": 197,
-   "t3": 541,
-   "rl": 256,
-   "tl": 345
-  },
-  "9502": {
-   "g": 17,
-   "r2": 305,
-   "t2": 597,
-   "r3": 176,
-   "t3": 450,
-   "rl": 258,
-   "tl": 335
+   "t3": 436,
+   "rl": 206,
+   "tl": 291
   }
  },
  "giocatori": [
@@ -431,16 +431,16 @@
    "presenze": 17
   },
   {
-   "nome": "Tevin Mack",
-   "squadra": "7",
-   "valutazione": 17.0,
-   "presenze": 15
-  },
-  {
    "nome": "Marcus Santos-silva",
    "squadra": "10050",
    "valutazione": 17.0,
    "presenze": 12
+  },
+  {
+   "nome": "Tevin Mack",
+   "squadra": "7",
+   "valutazione": 17.0,
+   "presenze": 15
   },
   {
    "nome": "Ife Ajayi",
@@ -455,14 +455,14 @@
    "presenze": 17
   },
   {
-   "nome": "Jeff Brooks",
-   "squadra": "9503",
+   "nome": "Keshawn Curry",
+   "squadra": "32106",
    "valutazione": 16.4,
    "presenze": 16
   },
   {
-   "nome": "Keshawn Curry",
-   "squadra": "32106",
+   "nome": "Jeff Brooks",
+   "squadra": "9503",
    "valutazione": 16.4,
    "presenze": 16
   },
@@ -545,14 +545,14 @@
    "presenze": 10
   },
   {
-   "nome": "Jayvon Graves",
-   "squadra": "13088",
+   "nome": "Jaron tremel Johnson",
+   "squadra": "36002",
    "valutazione": 14.6,
    "presenze": 17
   },
   {
-   "nome": "Jaron tremel Johnson",
-   "squadra": "36002",
+   "nome": "Jayvon Graves",
+   "squadra": "13088",
    "valutazione": 14.6,
    "presenze": 17
   },
@@ -605,14 +605,14 @@
    "presenze": 17
   },
   {
-   "nome": "Matteo Schina",
-   "squadra": "9555",
+   "nome": "Isaiah Brickner",
+   "squadra": "9502",
    "valutazione": 13.3,
    "presenze": 17
   },
   {
-   "nome": "Isaiah Brickner",
-   "squadra": "9502",
+   "nome": "Matteo Schina",
+   "squadra": "9555",
    "valutazione": 13.3,
    "presenze": 17
   },
@@ -863,18 +863,6 @@
    "presenze": 17
   },
   {
-   "nome": "Tommaso Vecchiola",
-   "squadra": "1501072",
-   "valutazione": 9.0,
-   "presenze": 17
-  },
-  {
-   "nome": "Mattia Acunzo",
-   "squadra": "11033",
-   "valutazione": 9.0,
-   "presenze": 16
-  },
-  {
    "nome": "Lorenzo Galmarini",
    "squadra": "32106",
    "valutazione": 9.0,
@@ -885,6 +873,18 @@
    "squadra": "9612",
    "valutazione": 9.0,
    "presenze": 17
+  },
+  {
+   "nome": "Tommaso Vecchiola",
+   "squadra": "1501072",
+   "valutazione": 9.0,
+   "presenze": 17
+  },
+  {
+   "nome": "Mattia Acunzo",
+   "squadra": "11033",
+   "valutazione": 9.0,
+   "presenze": 16
   },
   {
    "nome": "Marco Mollura",
@@ -905,16 +905,16 @@
    "presenze": 15
   },
   {
-   "nome": "Seneca Knight",
-   "squadra": "1501072",
-   "valutazione": 8.5,
-   "presenze": 12
-  },
-  {
    "nome": "Filippo Baldi rossi",
    "squadra": "1501072",
    "valutazione": 8.5,
    "presenze": 14
+  },
+  {
+   "nome": "Seneca Knight",
+   "squadra": "1501072",
+   "valutazione": 8.5,
+   "presenze": 12
   },
   {
    "nome": "Micheal Anumba",
@@ -935,14 +935,14 @@
    "presenze": 11
   },
   {
-   "nome": "Simone Aromando",
-   "squadra": "9503",
+   "nome": "Matteo Piccoli",
+   "squadra": "13088",
    "valutazione": 8.1,
    "presenze": 17
   },
   {
-   "nome": "Matteo Piccoli",
-   "squadra": "13088",
+   "nome": "Simone Aromando",
+   "squadra": "9503",
    "valutazione": 8.1,
    "presenze": 17
   },
