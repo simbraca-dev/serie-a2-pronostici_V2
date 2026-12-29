@@ -1,6 +1,6 @@
 window.PRONOSTICI = {
  "giornata": 18,
- "aggiornato": "2026-12-28T15:23",
+ "aggiornato": "2026-12-29T07:40",
  "partite": [
   {
    "giornata": 18,
