@@ -1,6 +1,6 @@
 window.PRONOSTICI = {
  "giornata": 19,
- "aggiornato": "2026-12-31T07:08",
+ "aggiornato": "2026-12-31T15:16",
  "partite": [
   {
    "giornata": 19,
@@ -81,7 +81,7 @@ window.PRONOSTICI = {
    "casa": "Reale Mutua Torino",
    "ospite": "Halley Campania Avellino Basket",
    "pc": 74,
-   "po": 76
+   "po": 75
   },
   {
    "giornata": 19,
