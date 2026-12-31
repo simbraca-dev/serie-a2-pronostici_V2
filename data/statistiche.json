@@ -1,7 +1,7 @@
 {
  "attacco": {
   "1": {
-   "g": 17,
+   "g": 18,
    "r2": 285,
    "t2": 560,
    "r3": 196,
@@ -10,7 +10,7 @@
    "tl": 302
   },
   "7": {
-   "g": 17,
+   "g": 18,
    "r2": 305,
    "t2": 604,
    "r3": 158,
@@ -19,7 +19,7 @@
    "tl": 325
   },
   "9502": {
-   "g": 17,
+   "g": 18,
    "r2": 285,
    "t2": 593,
    "r3": 188,
@@ -28,7 +28,7 @@
    "tl": 282
   },
   "9503": {
-   "g": 17,
+   "g": 18,
    "r2": 289,
    "t2": 588,
    "r3": 168,
@@ -37,7 +37,7 @@
    "tl": 321
   },
   "9555": {
-   "g": 17,
+   "g": 18,
    "r2": 344,
    "t2": 650,
    "r3": 121,
@@ -46,7 +46,7 @@
    "tl": 378
   },
   "9612": {
-   "g": 17,
+   "g": 18,
    "r2": 290,
    "t2": 554,
    "r3": 154,
@@ -55,7 +55,7 @@
    "tl": 382
   },
   "9675": {
-   "g": 17,
+   "g": 18,
    "r2": 349,
    "t2": 618,
    "r3": 146,
@@ -64,7 +64,7 @@
    "tl": 279
   },
   "9678": {
-   "g": 17,
+   "g": 18,
    "r2": 296,
    "t2": 624,
    "r3": 150,
@@ -73,7 +73,7 @@
    "tl": 328
   },
   "10050": {
-   "g": 17,
+   "g": 18,
    "r2": 334,
    "t2": 648,
    "r3": 157,
@@ -82,7 +82,7 @@
    "tl": 397
   },
   "11033": {
-   "g": 17,
+   "g": 18,
    "r2": 273,
    "t2": 566,
    "r3": 145,
@@ -91,7 +91,7 @@
    "tl": 305
   },
   "13088": {
-   "g": 17,
+   "g": 18,
    "r2": 326,
    "t2": 656,
    "r3": 153,
@@ -100,7 +100,7 @@
    "tl": 352
   },
   "32014": {
-   "g": 17,
+   "g": 18,
    "r2": 342,
    "t2": 672,
    "r3": 114,
@@ -109,7 +109,7 @@
    "tl": 392
   },
   "32106": {
-   "g": 17,
+   "g": 18,
    "r2": 275,
    "t2": 556,
    "r3": 173,
@@ -118,7 +118,7 @@
    "tl": 304
   },
   "36002": {
-   "g": 17,
+   "g": 18,
    "r2": 280,
    "t2": 510,
    "r3": 175,
@@ -127,7 +127,7 @@
    "tl": 351
   },
   "100118": {
-   "g": 17,
+   "g": 18,
    "r2": 278,
    "t2": 572,
    "r3": 153,
@@ -136,7 +136,7 @@
    "tl": 340
   },
   "100143": {
-   "g": 17,
+   "g": 18,
    "r2": 361,
    "t2": 674,
    "r3": 167,
@@ -145,7 +145,7 @@
    "tl": 288
   },
   "100145": {
-   "g": 17,
+   "g": 18,
    "r2": 312,
    "t2": 622,
    "r3": 132,
@@ -154,7 +154,7 @@
    "tl": 306
   },
   "1501072": {
-   "g": 17,
+   "g": 18,
    "r2": 327,
    "t2": 655,
    "r3": 128,
@@ -163,7 +163,7 @@
    "tl": 270
   },
   "1501075": {
-   "g": 17,
+   "g": 18,
    "r2": 254,
    "t2": 525,
    "r3": 161,
@@ -172,7 +172,7 @@
    "tl": 379
   },
   "1501090": {
-   "g": 17,
+   "g": 18,
    "r2": 318,
    "t2": 575,
    "r3": 177,
@@ -183,7 +183,7 @@
  },
  "difesa": {
   "100145": {
-   "g": 17,
+   "g": 18,
    "r2": 288,
    "t2": 589,
    "r3": 120,
@@ -192,7 +192,7 @@
    "tl": 397
   },
   "32014": {
-   "g": 17,
+   "g": 18,
    "r2": 294,
    "t2": 564,
    "r3": 167,
@@ -201,7 +201,7 @@
    "tl": 341
   },
   "9555": {
-   "g": 17,
+   "g": 18,
    "r2": 279,
    "t2": 567,
    "r3": 142,
@@ -210,7 +210,7 @@
    "tl": 310
   },
   "9675": {
-   "g": 17,
+   "g": 18,
    "r2": 324,
    "t2": 638,
    "r3": 143,
@@ -219,7 +219,7 @@
    "tl": 336
   },
   "1501072": {
-   "g": 17,
+   "g": 18,
    "r2": 288,
    "t2": 600,
    "r3": 154,
@@ -228,7 +228,7 @@
    "tl": 314
   },
   "1": {
-   "g": 17,
+   "g": 18,
    "r2": 290,
    "t2": 572,
    "r3": 158,
@@ -237,7 +237,7 @@
    "tl": 360
   },
   "7": {
-   "g": 17,
+   "g": 18,
    "r2": 345,
    "t2": 634,
    "r3": 160,
@@ -246,7 +246,7 @@
    "tl": 297
   },
   "9612": {
-   "g": 17,
+   "g": 18,
    "r2": 327,
    "t2": 604,
    "r3": 164,
@@ -255,7 +255,7 @@
    "tl": 344
   },
   "10050": {
-   "g": 17,
+   "g": 18,
    "r2": 340,
    "t2": 648,
    "r3": 154,
@@ -264,7 +264,7 @@
    "tl": 329
   },
   "9678": {
-   "g": 17,
+   "g": 18,
    "r2": 324,
    "t2": 585,
    "r3": 180,
@@ -273,7 +273,7 @@
    "tl": 284
   },
   "9502": {
-   "g": 17,
+   "g": 18,
    "r2": 305,
    "t2": 597,
    "r3": 176,
@@ -282,7 +282,7 @@
    "tl": 335
   },
   "11033": {
-   "g": 17,
+   "g": 18,
    "r2": 338,
    "t2": 690,
    "r3": 168,
@@ -291,7 +291,7 @@
    "tl": 291
   },
   "36002": {
-   "g": 17,
+   "g": 18,
    "r2": 279,
    "t2": 521,
    "r3": 197,
@@ -300,7 +300,7 @@
    "tl": 345
   },
   "100143": {
-   "g": 17,
+   "g": 18,
    "r2": 276,
    "t2": 560,
    "r3": 147,
@@ -309,7 +309,7 @@
    "tl": 360
   },
   "32106": {
-   "g": 17,
+   "g": 18,
    "r2": 312,
    "t2": 631,
    "r3": 146,
@@ -318,7 +318,7 @@
    "tl": 306
   },
   "100118": {
-   "g": 17,
+   "g": 18,
    "r2": 351,
    "t2": 642,
    "r3": 158,
@@ -327,7 +327,7 @@
    "tl": 337
   },
   "1501075": {
-   "g": 17,
+   "g": 18,
    "r2": 311,
    "t2": 623,
    "r3": 146,
@@ -336,7 +336,7 @@
    "tl": 291
   },
   "1501090": {
-   "g": 17,
+   "g": 18,
    "r2": 280,
    "t2": 598,
    "r3": 162,
@@ -345,7 +345,7 @@
    "tl": 292
   },
   "9503": {
-   "g": 17,
+   "g": 18,
    "r2": 291,
    "t2": 570,
    "r3": 152,
@@ -354,7 +354,7 @@
    "tl": 353
   },
   "13088": {
-   "g": 17,
+   "g": 18,
    "r2": 281,
    "t2": 589,
    "r3": 122,
@@ -367,110 +367,104 @@
   {
    "nome": "Jazz Johnson",
    "squadra": "9678",
-   "valutazione": 22.3,
-   "presenze": 12
-  },
-  {
-   "nome": "Regimantas Miniotas",
-   "squadra": "7",
-   "valutazione": 21.6,
-   "presenze": 17
+   "valutazione": 23.8,
+   "presenze": 13
   },
   {
    "nome": "Stacy Davis iv",
    "squadra": "100118",
-   "valutazione": 21.6,
-   "presenze": 12
+   "valutazione": 22.0,
+   "presenze": 13
+  },
+  {
+   "nome": "Regimantas Miniotas",
+   "squadra": "7",
+   "valutazione": 21.4,
+   "presenze": 18
   },
   {
    "nome": "Caleb Walker",
    "squadra": "9555",
-   "valutazione": 21.3,
-   "presenze": 17
+   "valutazione": 21.4,
+   "presenze": 18
   },
   {
    "nome": "Paulius Sorokas",
    "squadra": "1",
-   "valutazione": 21.0,
-   "presenze": 17
+   "valutazione": 21.2,
+   "presenze": 18
   },
   {
    "nome": "Jacorey Williams",
    "squadra": "9675",
-   "valutazione": 20.4,
-   "presenze": 17
+   "valutazione": 19.9,
+   "presenze": 18
   },
   {
    "nome": "Deshawn Freeman",
    "squadra": "9502",
-   "valutazione": 19.2,
-   "presenze": 10
-  },
-  {
-   "nome": "Matthew james Tiby",
-   "squadra": "13088",
-   "valutazione": 19.1,
-   "presenze": 16
+   "valutazione": 19.6,
+   "presenze": 11
   },
   {
    "nome": "Alessandro Gentile",
    "squadra": "32014",
-   "valutazione": 18.5,
-   "presenze": 15
+   "valutazione": 18.8,
+   "presenze": 16
   },
   {
-   "nome": "Justin Robinson",
-   "squadra": "9612",
-   "valutazione": 17.6,
-   "presenze": 14
+   "nome": "Matthew james Tiby",
+   "squadra": "13088",
+   "valutazione": 18.6,
+   "presenze": 17
   },
   {
    "nome": "Hasan Varence",
    "squadra": "32106",
-   "valutazione": 17.5,
-   "presenze": 17
+   "valutazione": 17.9,
+   "presenze": 18
   },
   {
    "nome": "Marcus Santos-silva",
    "squadra": "10050",
-   "valutazione": 17.0,
-   "presenze": 12
+   "valutazione": 17.8,
+   "presenze": 13
   },
   {
-   "nome": "Tevin Mack",
-   "squadra": "7",
-   "valutazione": 17.0,
+   "nome": "Justin Robinson",
+   "squadra": "9612",
+   "valutazione": 16.9,
    "presenze": 15
-  },
-  {
-   "nome": "Ife Ajayi",
-   "squadra": "9555",
-   "valutazione": 16.8,
-   "presenze": 17
-  },
-  {
-   "nome": "Matteo Imbro'",
-   "squadra": "1501075",
-   "valutazione": 16.4,
-   "presenze": 17
-  },
-  {
-   "nome": "Keshawn Curry",
-   "squadra": "32106",
-   "valutazione": 16.4,
-   "presenze": 16
   },
   {
    "nome": "Jeff Brooks",
    "squadra": "9503",
+   "valutazione": 16.6,
+   "presenze": 17
+  },
+  {
+   "nome": "Ife Ajayi",
+   "squadra": "9555",
+   "valutazione": 16.4,
+   "presenze": 18
+  },
+  {
+   "nome": "Tevin Mack",
+   "squadra": "7",
    "valutazione": 16.4,
    "presenze": 16
   },
   {
-   "nome": "Anthony Morse",
-   "squadra": "32014",
-   "valutazione": 16.2,
+   "nome": "Andrea Cinciarini",
+   "squadra": "9675",
+   "valutazione": 16.4,
    "presenze": 15
+  },
+  {
+   "nome": "Keshawn Curry",
+   "squadra": "32106",
+   "valutazione": 16.3,
+   "presenze": 17
   },
   {
    "nome": "Nicola Berdini",
@@ -479,10 +473,10 @@
    "presenze": 15
   },
   {
-   "nome": "Lucio Redivo",
-   "squadra": "1501072",
+   "nome": "Matteo Imbro'",
+   "squadra": "1501075",
    "valutazione": 16.2,
-   "presenze": 17
+   "presenze": 18
   },
   {
    "nome": "Davide Denegri",
@@ -491,34 +485,40 @@
    "presenze": 12
   },
   {
+   "nome": "Lucio Redivo",
+   "squadra": "1501072",
+   "valutazione": 16.1,
+   "presenze": 18
+  },
+  {
    "nome": "Domenico D'argenzio",
    "squadra": "36002",
-   "valutazione": 16.1,
-   "presenze": 16
-  },
-  {
-   "nome": "Joonas Riismaa",
-   "squadra": "9503",
-   "valutazione": 15.9,
-   "presenze": 15
-  },
-  {
-   "nome": "Andrea Cinciarini",
-   "squadra": "9675",
-   "valutazione": 15.9,
-   "presenze": 14
-  },
-  {
-   "nome": "Federico Massone",
-   "squadra": "100145",
-   "valutazione": 15.6,
+   "valutazione": 16.0,
    "presenze": 17
   },
   {
    "nome": "Blake Francis",
    "squadra": "1501090",
+   "valutazione": 15.5,
+   "presenze": 18
+  },
+  {
+   "nome": "Anthony Morse",
+   "squadra": "32014",
+   "valutazione": 15.5,
+   "presenze": 16
+  },
+  {
+   "nome": "Tariq Owens",
+   "squadra": "1501090",
+   "valutazione": 15.3,
+   "presenze": 18
+  },
+  {
+   "nome": "Joonas Riismaa",
+   "squadra": "9503",
    "valutazione": 15.2,
-   "presenze": 17
+   "presenze": 16
   },
   {
    "nome": "Avery Woodson",
@@ -527,34 +527,40 @@
    "presenze": 11
   },
   {
+   "nome": "Federico Massone",
+   "squadra": "100145",
+   "valutazione": 15.0,
+   "presenze": 18
+  },
+  {
    "nome": "Samuele Moretti",
    "squadra": "100118",
-   "valutazione": 14.8,
-   "presenze": 17
-  },
-  {
-   "nome": "Tariq Owens",
-   "squadra": "1501090",
-   "valutazione": 14.7,
-   "presenze": 17
-  },
-  {
-   "nome": "Bryce Nze",
-   "squadra": "9503",
-   "valutazione": 14.7,
-   "presenze": 10
-  },
-  {
-   "nome": "Jaron tremel Johnson",
-   "squadra": "36002",
-   "valutazione": 14.6,
-   "presenze": 17
+   "valutazione": 14.9,
+   "presenze": 18
   },
   {
    "nome": "Jayvon Graves",
    "squadra": "13088",
-   "valutazione": 14.6,
-   "presenze": 17
+   "valutazione": 14.4,
+   "presenze": 18
+  },
+  {
+   "nome": "Marquis Barnett",
+   "squadra": "11033",
+   "valutazione": 14.3,
+   "presenze": 18
+  },
+  {
+   "nome": "Jaron tremel Johnson",
+   "squadra": "36002",
+   "valutazione": 14.2,
+   "presenze": 18
+  },
+  {
+   "nome": "Mattia Udom",
+   "squadra": "100143",
+   "valutazione": 14.2,
+   "presenze": 18
   },
   {
    "nome": "Mattia Palumbo",
@@ -563,34 +569,46 @@
    "presenze": 17
   },
   {
+   "nome": "Isaiah Brickner",
+   "squadra": "9502",
+   "valutazione": 14.0,
+   "presenze": 18
+  },
+  {
+   "nome": "Pierpaolo Marini",
+   "squadra": "100143",
+   "valutazione": 14.0,
+   "presenze": 18
+  },
+  {
+   "nome": "Alexander Cicchetti",
+   "squadra": "9612",
+   "valutazione": 13.9,
+   "presenze": 18
+  },
+  {
    "nome": "Kendrick Ray",
    "squadra": "9675",
    "valutazione": 13.9,
+   "presenze": 18
+  },
+  {
+   "nome": "Bryce Nze",
+   "squadra": "9503",
+   "valutazione": 13.7,
+   "presenze": 11
+  },
+  {
+   "nome": "Riccardo Chinellato",
+   "squadra": "7",
+   "valutazione": 13.5,
    "presenze": 17
   },
   {
    "nome": "Terry Allen",
    "squadra": "100145",
-   "valutazione": 13.8,
-   "presenze": 17
-  },
-  {
-   "nome": "Riccardo Chinellato",
-   "squadra": "7",
-   "valutazione": 13.6,
-   "presenze": 16
-  },
-  {
-   "nome": "Marquis Barnett",
-   "squadra": "11033",
-   "valutazione": 13.6,
-   "presenze": 17
-  },
-  {
-   "nome": "Alexander Cicchetti",
-   "squadra": "9612",
-   "valutazione": 13.5,
-   "presenze": 17
+   "valutazione": 13.4,
+   "presenze": 18
   },
   {
    "nome": "Devonte Green",
@@ -599,124 +617,112 @@
    "presenze": 15
   },
   {
-   "nome": "Pierpaolo Marini",
-   "squadra": "100143",
-   "valutazione": 13.4,
-   "presenze": 17
-  },
-  {
-   "nome": "Isaiah Brickner",
-   "squadra": "9502",
-   "valutazione": 13.3,
-   "presenze": 17
-  },
-  {
    "nome": "Matteo Schina",
    "squadra": "9555",
-   "valutazione": 13.3,
-   "presenze": 17
-  },
-  {
-   "nome": "Giacomo Dell'agnello",
-   "squadra": "1501090",
-   "valutazione": 13.1,
-   "presenze": 17
-  },
-  {
-   "nome": "Mattia Udom",
-   "squadra": "100143",
-   "valutazione": 12.9,
-   "presenze": 17
+   "valutazione": 13.4,
+   "presenze": 18
   },
   {
    "nome": "Alfredo Boglio",
    "squadra": "9502",
-   "valutazione": 12.9,
-   "presenze": 17
-  },
-  {
-   "nome": "Dustin Hogue",
-   "squadra": "9678",
-   "valutazione": 12.9,
-   "presenze": 17
-  },
-  {
-   "nome": "Deshawn Stephens",
-   "squadra": "100143",
-   "valutazione": 12.9,
-   "presenze": 17
-  },
-  {
-   "nome": "Matteo Fantinelli",
-   "squadra": "1",
-   "valutazione": 12.6,
-   "presenze": 16
-  },
-  {
-   "nome": "Luca Tozzi",
-   "squadra": "13088",
-   "valutazione": 12.4,
-   "presenze": 17
-  },
-  {
-   "nome": "Filippo Gallo",
-   "squadra": "9502",
-   "valutazione": 12.1,
-   "presenze": 12
-  },
-  {
-   "nome": "Francesco Pellegrino",
-   "squadra": "11033",
-   "valutazione": 12.0,
-   "presenze": 17
+   "valutazione": 13.2,
+   "presenze": 18
   },
   {
    "nome": "Jalen Henry",
    "squadra": "36002",
-   "valutazione": 12.0,
+   "valutazione": 13.1,
+   "presenze": 18
+  },
+  {
+   "nome": "Luca Tozzi",
+   "squadra": "13088",
+   "valutazione": 12.6,
+   "presenze": 18
+  },
+  {
+   "nome": "Dustin Hogue",
+   "squadra": "9678",
+   "valutazione": 12.5,
+   "presenze": 18
+  },
+  {
+   "nome": "Giacomo Dell'agnello",
+   "squadra": "1501090",
+   "valutazione": 12.4,
+   "presenze": 18
+  },
+  {
+   "nome": "Deshawn Stephens",
+   "squadra": "100143",
+   "valutazione": 12.4,
+   "presenze": 18
+  },
+  {
+   "nome": "Matteo Fantinelli",
+   "squadra": "1",
+   "valutazione": 12.4,
    "presenze": 17
   },
   {
    "nome": "Zach Harvey",
    "squadra": "100145",
-   "valutazione": 11.9,
-   "presenze": 17
+   "valutazione": 12.1,
+   "presenze": 18
   },
   {
    "nome": "Alessandro Grande",
    "squadra": "9503",
-   "valutazione": 11.6,
-   "presenze": 17
+   "valutazione": 11.8,
+   "presenze": 18
   },
   {
-   "nome": "Nazzareno Italiano",
-   "squadra": "32014",
-   "valutazione": 11.5,
-   "presenze": 17
+   "nome": "Francesco Pellegrino",
+   "squadra": "11033",
+   "valutazione": 11.7,
+   "presenze": 18
   },
   {
    "nome": "Andrea De nicolao",
    "squadra": "7",
    "valutazione": 11.4,
-   "presenze": 17
+   "presenze": 18
   },
   {
    "nome": "Alessandro Zanelli",
    "squadra": "1",
-   "valutazione": 11.1,
-   "presenze": 17
+   "valutazione": 11.2,
+   "presenze": 18
   },
   {
-   "nome": "Lorenzo Piccin",
-   "squadra": "1501075",
-   "valutazione": 10.9,
-   "presenze": 17
+   "nome": "Giovanni Tomassini",
+   "squadra": "100143",
+   "valutazione": 11.2,
+   "presenze": 18
   },
   {
-   "nome": "Raphael Gaspardo",
+   "nome": "Nazzareno Italiano",
+   "squadra": "32014",
+   "valutazione": 11.0,
+   "presenze": 18
+  },
+  {
+   "nome": "Mattia Ceccato",
    "squadra": "10050",
    "valutazione": 10.9,
-   "presenze": 16
+   "presenze": 18
+  },
+  {
+   "nome": "Filippo Gallo",
+   "squadra": "9502",
+   "valutazione": 10.8,
+   "presenze": 13
+  },
+  {
+   "nome": "Alessandro Ferrari",
+   "squadra": "1501072",
+   "valutazione": 10.8,
+   "presenze": 17
   },
   {
    "nome": "Lorenzo Penna",
@@ -731,39 +737,33 @@
    "presenze": 13
   },
   {
+   "nome": "Simone Zanotti",
+   "squadra": "9555",
+   "valutazione": 10.7,
+   "presenze": 16
+  },
+  {
+   "nome": "Lorenzo Piccin",
+   "squadra": "1501075",
+   "valutazione": 10.7,
+   "presenze": 18
+  },
+  {
    "nome": "Toni Perkovic",
    "squadra": "10050",
    "valutazione": 10.6,
-   "presenze": 16
+   "presenze": 17
   },
   {
    "nome": "Matteo Berti",
    "squadra": "1501072",
    "valutazione": 10.6,
-   "presenze": 14
+   "presenze": 15
   },
   {
-   "nome": "Cody Demps",
-   "squadra": "100143",
-   "valutazione": 10.5,
-   "presenze": 17
-  },
-  {
-   "nome": "Ion Lupusor",
-   "squadra": "11033",
-   "valutazione": 10.5,
-   "presenze": 17
-  },
-  {
-   "nome": "Edoardo Tiberti",
-   "squadra": "9502",
-   "valutazione": 10.5,
-   "presenze": 17
-  },
-  {
-   "nome": "Mattia Ceccato",
+   "nome": "Raphael Gaspardo",
    "squadra": "10050",
-   "valutazione": 10.4,
+   "valutazione": 10.5,
    "presenze": 17
   },
   {
@@ -773,22 +773,22 @@
    "presenze": 10
   },
   {
-   "nome": "Simone Zanotti",
-   "squadra": "9555",
-   "valutazione": 10.3,
-   "presenze": 15
-  },
-  {
    "nome": "Todor Radonjic",
    "squadra": "1",
    "valutazione": 10.3,
-   "presenze": 17
+   "presenze": 18
   },
   {
-   "nome": "Alessandro Ferrari",
-   "squadra": "1501072",
+   "nome": "Matteo Bogliardi",
+   "squadra": "9678",
    "valutazione": 10.3,
-   "presenze": 16
+   "presenze": 18
+  },
+  {
+   "nome": "Alessandro Simioni",
+   "squadra": "100143",
+   "valutazione": 10.3,
+   "presenze": 18
   },
   {
    "nome": "Saverio Bartoli",
@@ -797,26 +797,38 @@
    "presenze": 17
   },
   {
+   "nome": "Cody Demps",
+   "squadra": "100143",
+   "valutazione": 10.2,
+   "presenze": 18
+  },
+  {
    "nome": "Romello White",
    "squadra": "1501075",
    "valutazione": 10.1,
    "presenze": 12
   },
   {
-   "nome": "Alessandro Simioni",
-   "squadra": "100143",
-   "valutazione": 10.0,
-   "presenze": 17
-  },
-  {
    "nome": "Vittorio Nobile",
    "squadra": "36002",
-   "valutazione": 10.0,
-   "presenze": 15
+   "valutazione": 10.1,
+   "presenze": 16
   },
   {
-   "nome": "Giovanni Tomassini",
-   "squadra": "100143",
+   "nome": "Edoardo Tiberti",
+   "squadra": "9502",
+   "valutazione": 10.1,
+   "presenze": 18
+  },
+  {
+   "nome": "Ion Lupusor",
+   "squadra": "11033",
+   "valutazione": 9.9,
+   "presenze": 18
+  },
+  {
+   "nome": "Mattia Acunzo",
+   "squadra": "11033",
    "valutazione": 9.9,
    "presenze": 17
   },
@@ -824,7 +836,7 @@
    "nome": "Andrea  Lo biondo",
    "squadra": "36002",
    "valutazione": 9.8,
-   "presenze": 17
+   "presenze": 18
   },
   {
    "nome": "Michele Vitali",
@@ -833,40 +845,28 @@
    "presenze": 13
   },
   {
-   "nome": "Matteo Bogliardi",
-   "squadra": "9678",
+   "nome": "Nemanja Gajic",
+   "squadra": "9502",
    "valutazione": 9.5,
    "presenze": 17
   },
   {
-   "nome": "Nemanja Gajic",
-   "squadra": "9502",
-   "valutazione": 9.3,
-   "presenze": 16
+   "nome": "Tommaso Vecchiola",
+   "squadra": "1501072",
+   "valutazione": 9.4,
+   "presenze": 18
   },
   {
    "nome": "Davide Pascolo",
    "squadra": "10050",
-   "valutazione": 9.2,
-   "presenze": 17
+   "valutazione": 9.3,
+   "presenze": 18
   },
   {
-   "nome": "Stefano Gentile",
-   "squadra": "32014",
-   "valutazione": 9.1,
-   "presenze": 17
-  },
-  {
-   "nome": "Luca Conti",
-   "squadra": "100118",
-   "valutazione": 9.1,
-   "presenze": 17
-  },
-  {
-   "nome": "Lorenzo Galmarini",
+   "nome": "Lorenzo Calbini",
    "squadra": "32106",
-   "valutazione": 9.0,
-   "presenze": 15
+   "valutazione": 9.1,
+   "presenze": 17
   },
   {
    "nome": "Davide Bruttini",
@@ -875,94 +875,94 @@
    "presenze": 17
   },
   {
-   "nome": "Tommaso Vecchiola",
-   "squadra": "1501072",
-   "valutazione": 9.0,
-   "presenze": 17
-  },
-  {
-   "nome": "Mattia Acunzo",
-   "squadra": "11033",
-   "valutazione": 9.0,
-   "presenze": 16
-  },
-  {
    "nome": "Marco Mollura",
    "squadra": "1501090",
-   "valutazione": 8.8,
-   "presenze": 16
-  },
-  {
-   "nome": "Mihajlo Jerkovic",
-   "squadra": "9678",
-   "valutazione": 8.7,
-   "presenze": 10
-  },
-  {
-   "nome": "Jordan Harris",
-   "squadra": "11033",
-   "valutazione": 8.7,
-   "presenze": 15
+   "valutazione": 8.9,
+   "presenze": 17
   },
   {
    "nome": "Filippo Baldi rossi",
    "squadra": "1501072",
-   "valutazione": 8.5,
-   "presenze": 14
+   "valutazione": 8.8,
+   "presenze": 15
   },
   {
    "nome": "Seneca Knight",
    "squadra": "1501072",
-   "valutazione": 8.5,
-   "presenze": 12
+   "valutazione": 8.8,
+   "presenze": 13
   },
   {
-   "nome": "Micheal Anumba",
-   "squadra": "9612",
-   "valutazione": 8.5,
-   "presenze": 17
-  },
-  {
-   "nome": "Lorenzo Calbini",
+   "nome": "Lorenzo Galmarini",
    "squadra": "32106",
-   "valutazione": 8.4,
+   "valutazione": 8.8,
    "presenze": 16
   },
   {
    "nome": "Quirino De laurentiis",
    "squadra": "1501075",
-   "valutazione": 8.4,
-   "presenze": 11
+   "valutazione": 8.7,
+   "presenze": 12
+  },
+  {
+   "nome": "Stefano Gentile",
+   "squadra": "32014",
+   "valutazione": 8.7,
+   "presenze": 18
   },
   {
    "nome": "Simone Aromando",
    "squadra": "9503",
-   "valutazione": 8.1,
-   "presenze": 17
+   "valutazione": 8.6,
+   "presenze": 18
   },
   {
    "nome": "Matteo Piccoli",
    "squadra": "13088",
-   "valutazione": 8.1,
-   "presenze": 17
+   "valutazione": 8.5,
+   "presenze": 18
   },
   {
-   "nome": "Nicola Fantoma",
-   "squadra": "9502",
-   "valutazione": 7.9,
-   "presenze": 17
+   "nome": "Luca Conti",
+   "squadra": "100118",
+   "valutazione": 8.5,
+   "presenze": 18
   },
   {
-   "nome": "Lorenzo Benvenuti",
-   "squadra": "100145",
-   "valutazione": 7.8,
-   "presenze": 13
+   "nome": "Mihajlo Jerkovic",
+   "squadra": "9678",
+   "valutazione": 8.5,
+   "presenze": 11
+  },
+  {
+   "nome": "Micheal Anumba",
+   "squadra": "9612",
+   "valutazione": 8.4,
+   "presenze": 18
   },
   {
    "nome": "Stefano Faloppa",
    "squadra": "100145",
-   "valutazione": 7.8,
-   "presenze": 17
+   "valutazione": 8.3,
+   "presenze": 18
+  },
+  {
+   "nome": "Michele Serpilli",
+   "squadra": "1501090",
+   "valutazione": 8.3,
+   "presenze": 18
+  },
+  {
+   "nome": "Jordan Harris",
+   "squadra": "11033",
+   "valutazione": 8.3,
+   "presenze": 16
+  },
+  {
+   "nome": "Lorenzo Benvenuti",
+   "squadra": "100145",
+   "valutazione": 8.0,
+   "presenze": 14
   }
  ]
 }

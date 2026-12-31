@@ -2,201 +2,201 @@
  {
   "squadra": "Libertas Livorno 1947",
   "id": "13088",
-  "punti": 30,
-  "g": 17,
-  "v": 15,
+  "punti": 32,
+  "g": 18,
+  "v": 16,
   "p": 2,
-  "fatti": 1363,
-  "subiti": 1175
+  "fatti": 1446,
+  "subiti": 1241
  },
  {
   "squadra": "Dole Basket Rimini",
   "id": "100143",
-  "punti": 26,
-  "g": 17,
-  "v": 13,
+  "punti": 28,
+  "g": 18,
+  "v": 14,
   "p": 4,
-  "fatti": 1434,
-  "subiti": 1252
+  "fatti": 1525,
+  "subiti": 1325
  },
  {
   "squadra": "Halley Campania Avellino Basket",
   "id": "1501090",
-  "punti": 26,
-  "g": 17,
-  "v": 13,
+  "punti": 28,
+  "g": 18,
+  "v": 14,
   "p": 4,
-  "fatti": 1371,
-  "subiti": 1240
+  "fatti": 1466,
+  "subiti": 1322
+ },
+ {
+  "squadra": "Lumos Pistoia Basket",
+  "id": "9555",
+  "punti": 26,
+  "g": 18,
+  "v": 13,
+  "p": 5,
+  "fatti": 1399,
+  "subiti": 1277
  },
  {
   "squadra": "Flats Service Fortitudo Bologna",
   "id": "1",
   "punti": 26,
-  "g": 17,
+  "g": 18,
   "v": 13,
-  "p": 4,
-  "fatti": 1388,
-  "subiti": 1296
- },
- {
-  "squadra": "Lumos Pistoia Basket",
-  "id": "9555",
-  "punti": 24,
-  "g": 17,
-  "v": 12,
   "p": 5,
-  "fatti": 1323,
-  "subiti": 1209
+  "fatti": 1457,
+  "subiti": 1367
  },
  {
   "squadra": "Valtur Brindisi",
   "id": "9675",
   "punti": 22,
-  "g": 17,
+  "g": 18,
   "v": 11,
-  "p": 6,
-  "fatti": 1347,
-  "subiti": 1313
+  "p": 7,
+  "fatti": 1420,
+  "subiti": 1404
  },
  {
   "squadra": "Reale Mutua Torino",
   "id": "100145",
   "punti": 22,
-  "g": 17,
+  "g": 18,
   "v": 11,
-  "p": 6,
-  "fatti": 1241,
-  "subiti": 1224
+  "p": 7,
+  "fatti": 1312,
+  "subiti": 1311
  },
  {
   "squadra": "RSR Sebastiani Rieti",
   "id": "1501075",
   "punti": 22,
-  "g": 17,
+  "g": 18,
   "v": 11,
-  "p": 6,
-  "fatti": 1272,
-  "subiti": 1266
+  "p": 7,
+  "fatti": 1338,
+  "subiti": 1349
  },
  {
   "squadra": "UEB Gesteco Cividale",
   "id": "1501072",
-  "punti": 18,
-  "g": 17,
-  "v": 9,
+  "punti": 20,
+  "g": 18,
+  "v": 10,
   "p": 8,
-  "fatti": 1226,
-  "subiti": 1269
+  "fatti": 1320,
+  "subiti": 1349
  },
  {
   "squadra": "Unieuro Forlì",
   "id": "10050",
-  "punti": 16,
-  "g": 17,
-  "v": 8,
+  "punti": 18,
+  "g": 18,
+  "v": 9,
   "p": 9,
-  "fatti": 1410,
-  "subiti": 1380
+  "fatti": 1497,
+  "subiti": 1451
  },
  {
   "squadra": "Banco di Sardegna Sassari",
   "id": "9503",
-  "punti": 14,
-  "g": 17,
-  "v": 7,
+  "punti": 16,
+  "g": 18,
+  "v": 8,
   "p": 10,
-  "fatti": 1329,
-  "subiti": 1309
+  "fatti": 1400,
+  "subiti": 1378
  },
  {
   "squadra": "Gemini Mestre",
   "id": "32106",
-  "punti": 14,
-  "g": 17,
-  "v": 8,
+  "punti": 16,
+  "g": 18,
+  "v": 9,
   "p": 9,
-  "fatti": 1291,
-  "subiti": 1291
+  "fatti": 1372,
+  "subiti": 1370
  },
  {
   "squadra": "Elachem Vigevano 1955",
   "id": "9502",
-  "punti": 14,
-  "g": 17,
-  "v": 7,
+  "punti": 16,
+  "g": 18,
+  "v": 8,
   "p": 10,
-  "fatti": 1338,
-  "subiti": 1396
+  "fatti": 1423,
+  "subiti": 1468
  },
  {
   "squadra": "Wegreenit Urania Milano",
   "id": "32014",
   "punti": 12,
-  "g": 17,
+  "g": 18,
   "v": 6,
-  "p": 11,
-  "fatti": 1280,
-  "subiti": 1337
+  "p": 12,
+  "fatti": 1359,
+  "subiti": 1418
  },
  {
   "squadra": "CMT Orange Tools Pesaro",
   "id": "7",
   "punti": 12,
-  "g": 17,
+  "g": 18,
   "v": 6,
-  "p": 11,
-  "fatti": 1323,
-  "subiti": 1399
+  "p": 12,
+  "fatti": 1391,
+  "subiti": 1475
  },
  {
   "squadra": "Ferraroni Juvi Cremona 1952",
   "id": "9612",
   "punti": 10,
-  "g": 17,
+  "g": 18,
   "v": 5,
-  "p": 12,
-  "fatti": 1311,
-  "subiti": 1387
+  "p": 13,
+  "fatti": 1391,
+  "subiti": 1481
+ },
+ {
+  "squadra": "Crifo Wines Ruvo di Puglia",
+  "id": "9678",
+  "punti": 10,
+  "g": 18,
+  "v": 5,
+  "p": 13,
+  "fatti": 1387,
+  "subiti": 1483
  },
  {
   "squadra": "ProValue Juvecaserta 2021",
   "id": "36002",
   "punti": 8,
-  "g": 17,
+  "g": 18,
   "v": 4,
-  "p": 13,
-  "fatti": 1346,
-  "subiti": 1405
- },
- {
-  "squadra": "Crifo Wines Ruvo di Puglia",
-  "id": "9678",
-  "punti": 8,
-  "g": 17,
-  "v": 4,
-  "p": 13,
-  "fatti": 1295,
-  "subiti": 1397
+  "p": 14,
+  "fatti": 1432,
+  "subiti": 1497
  },
  {
   "squadra": "La T Tecnica Gema Montecatini",
   "id": "11033",
   "punti": 8,
-  "g": 17,
+  "g": 18,
   "v": 4,
-  "p": 13,
-  "fatti": 1203,
-  "subiti": 1382
+  "p": 14,
+  "fatti": 1275,
+  "subiti": 1467
  },
  {
   "squadra": "Sella Cento",
   "id": "100118",
   "punti": 6,
-  "g": 17,
+  "g": 18,
   "v": 3,
-  "p": 14,
-  "fatti": 1267,
-  "subiti": 1431
+  "p": 15,
+  "fatti": 1349,
+  "subiti": 1526
  }
 ]
