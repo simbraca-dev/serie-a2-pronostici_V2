@@ -497,16 +497,16 @@
    "presenze": 17
   },
   {
-   "nome": "Anthony Morse",
-   "squadra": "32014",
-   "valutazione": 15.5,
-   "presenze": 16
-  },
-  {
    "nome": "Blake Francis",
    "squadra": "1501090",
    "valutazione": 15.5,
    "presenze": 18
+  },
+  {
+   "nome": "Anthony Morse",
+   "squadra": "32014",
+   "valutazione": 15.5,
+   "presenze": 16
   },
   {
    "nome": "Tariq Owens",
@@ -569,14 +569,14 @@
    "presenze": 17
   },
   {
-   "nome": "Pierpaolo Marini",
-   "squadra": "100143",
+   "nome": "Isaiah Brickner",
+   "squadra": "9502",
    "valutazione": 14.0,
    "presenze": 18
   },
   {
-   "nome": "Isaiah Brickner",
-   "squadra": "9502",
+   "nome": "Pierpaolo Marini",
+   "squadra": "100143",
    "valutazione": 14.0,
    "presenze": 18
   },
@@ -647,14 +647,14 @@
    "presenze": 18
   },
   {
-   "nome": "Deshawn Stephens",
-   "squadra": "100143",
+   "nome": "Giacomo Dell'agnello",
+   "squadra": "1501090",
    "valutazione": 12.4,
    "presenze": 18
   },
   {
-   "nome": "Giacomo Dell'agnello",
-   "squadra": "1501090",
+   "nome": "Deshawn Stephens",
+   "squadra": "100143",
    "valutazione": 12.4,
    "presenze": 18
   },
@@ -899,16 +899,16 @@
    "presenze": 16
   },
   {
-   "nome": "Stefano Gentile",
-   "squadra": "32014",
-   "valutazione": 8.7,
-   "presenze": 18
-  },
-  {
    "nome": "Quirino De laurentiis",
    "squadra": "1501075",
    "valutazione": 8.7,
    "presenze": 12
+  },
+  {
+   "nome": "Stefano Gentile",
+   "squadra": "32014",
+   "valutazione": 8.7,
+   "presenze": 18
   },
   {
    "nome": "Simone Aromando",
